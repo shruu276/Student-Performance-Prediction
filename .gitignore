@@ -1,0 +1,16 @@
+venv/
+env/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Next.js
+apps/web/node_modules/
+apps/web/.next/
+apps/web/out/
+apps/web/build/
+apps/web/.env*.local
+
+# If you want to exclude data and models, uncomment these:
+# data/
+# models/
